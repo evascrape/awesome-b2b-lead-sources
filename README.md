@@ -69,6 +69,7 @@ Tools that return named contacts (name, title, work email, phone) for a filter. 
 
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence platform with a contact database and sequencing.
 - [Evascrape](https://evascrape.com/) - Builds lead lists from LinkedIn-style filters, Apollo.io search URLs or Google Maps searches and delivers a CSV; prepaid, priced per delivered record ([pricing](https://evascrape.com/pricing), [data sources](https://evascrape.com/compliance)). Also available as an [Apify actor](https://apify.com/evascrape/b2b-leads-finder) and an [MCP server](https://github.com/evascrape/evascrape-mcp). *Maintained by the authors of this list.*
+- [FairValid](https://fairvalid.com/help/fairmatch) - FairMatch searches B2B contacts by filters and unlocks verified contacts with credits; account required, 300 shared free credits monthly then paid, four credits per new contact.
 - [Hunter](https://hunter.io/) - Finds and verifies email addresses by company domain.
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company or title.
