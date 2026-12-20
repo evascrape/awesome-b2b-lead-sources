@@ -70,6 +70,7 @@ Tools that return named contacts (name, title, work email, phone) for a filter. 
 - [Apollo.io](https://www.apollo.io/) - Sales intelligence platform with a contact database and sequencing.
 - [Evascrape](https://evascrape.com/) - Builds lead lists from LinkedIn-style filters, Apollo.io search URLs or Google Maps searches and delivers a CSV; prepaid, priced per delivered record ([pricing](https://evascrape.com/pricing), [data sources](https://evascrape.com/compliance)). Also available as an [Apify actor](https://apify.com/evascrape/b2b-leads-finder) and an [MCP server](https://github.com/evascrape/evascrape-mcp). *Maintained by the authors of this list.*
 - [Hunter](https://hunter.io/) - Finds and verifies email addresses by company domain.
+- [Leadsets](https://www.leadsets.ai/) - B2B contact and company data API and remote MCP server for AI agents, with people and company search, enrichment and email verification.
 - [Lusha](https://www.lusha.com/) - Contact and company data with a browser extension.
 - [RocketReach](https://rocketreach.co/) - Contact lookup by name, company or title.
 - [Snov.io](https://snov.io/) - Email finder, verifier and outreach tool.
